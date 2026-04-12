@@ -5,6 +5,8 @@ import App from "./App";
 import { ProvedorAutenticacao } from "./contexto/AutenticacaoContexto";
 import "./index.css";
 
+
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter>
